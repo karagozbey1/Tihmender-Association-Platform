@@ -1,6 +1,6 @@
 # TİHMENDER — Kurumsal Dernek Web Platformu ve Yönetim Sistemi
 
-> **Erişim ve Şeffaflık Notu:** Bu platform Türkiye İmam Hatipliler Mensupları Derneği için canlı üretim ortamında çalışan kurumsal bir sistem olduğundan kaynak kodları özel bir depoda tutulmaktadır. Bu doküman, sistemin katmanlı yazılım mimarisini, veri modelini, güvenlik sertleştirmelerini, Nginx tabanlı dağıtım kurgusunu ve çok katmanlı test otomasyonunu teknik açıdan incelemek isteyen mühendisler ve yöneticiler için hazırlanmıştır.
+> **Erişim ve Şeffaflık Notu:** Bu platform tuzla İmam Hatipliler mezunları ve Mensupları Derneği için canlı üretim ortamında çalışan kurumsal bir sistem olduğundan kaynak kodları özel bir depoda tutulmaktadır. Bu doküman, sistemin katmanlı yazılım mimarisini, veri modelini, güvenlik sertleştirmelerini, Nginx tabanlı dağıtım kurgusunu ve çok katmanlı test otomasyonunu teknik açıdan incelemek isteyen mühendisler ve yöneticiler için hazırlanmıştır.
 
 ## Proje Özeti ve Çözdüğü Problem
 
